@@ -1,2 +1,2 @@
 LLM need context every time.
-Context is amont of tokens LLM can take take once.
+Context is amount of tokens LLM can take at once.
